@@ -1,0 +1,31 @@
+{
+  "project": "TwoClocks: Adaptive Chunked Prefill for Single-GPU LLM Inference",
+  "source_snapshot_commit": "b1d545f3002669299b14552a5ba8a91798fff10c",
+  "practice_result_source": "results/practice_official_t4.json",
+  "report_source": "report.pdf",
+  "private_oracle_validation": "Not independently verified by public practice results",
+  "sha256": {
+    "README.md": "18c259609c0025355ad1840428a58ff87e1c9c7711d1e81ad34d2fad5bdd19a2",
+    "report.pdf": "baffa2f6c6c55123e8823bda2a35032f9890927f4bcd16de27a5ed30049de9b6",
+    "requirements.txt": "5536dc17d2a5be9dd5a77724dae513c2b4dc778a16c742898344db3388fc9cdb",
+    "pytest.ini": "b3dafa7cf64f8072837d6c21d39d948982fe82a70b15d193304aac31a8b923fa",
+    "PACKAGE_MANIFEST.json": "e48b0a54c526ee01a70c9a8cb8dcd937c0d83890d2101319e5c81851f73e9c20",
+    "submission.py": "5197bc7d56341f2bfd5abf97a8409ea53315382cd8db3243b28ed2f488f8ac47",
+    "hackathon/submission.py": "9a17efea4d7a71f36073913abbb262bb853a4eecafb4879111f64ad8c5bc1e0e",
+    "hackathon/practice_runner.py": "b2a063f207f782bfbbdb27416b90ac6e5b182445ea2c5dd0f5f00083b736a26f",
+    "hackathon/analyze_results.py": "9b8561f3fdbceb92166b10af0405dad4a438833fd144c301a5fb2ce7e3b53bd3",
+    "hackathon/src/batched_engine.py": "34c0d4126cf28497e4e868a6629891654143718540b97b9c5272a80a5c51259f",
+    "hackathon/src/engine.py": "6152424b999ba6c4f7aa0cbf8775a89dfb5ab76358bb8d36f3e11482950a588d",
+    "hackathon/src/adaptive_scheduler.py": "44efb8a34bfc50ffeeb21f5b185b8704fc01398670adf2639a543f364c91b5f8",
+    "hackathon/src/inference.py": "035cd62340611176e3f53ba20d6b73ece218fa93e03fac30381cca2323d7573f",
+    "hackathon/src/request_state.py": "d582fc75fdb6823e771dfe822e6b1531d200978bec15eb34dd63c253b0a68cfc",
+    "hackathon/src/metrics.py": "6325e9f1a785d7996238436c221f70871a5e7f9dad3a097dd4c3cf20d88a885c",
+    "hackathon/tests/test_analyze_results.py": "eb77ea8bc17cdb9cf26b906f1ef474b5abd5e03877b42723cba9cdd854833391",
+    "hackathon/tests/test_engine.py": "023fbcbe9c65bd4f4a2602bd0da1a51a77a980c17a6bc1d600535d22cc415a92",
+    "hackathon/tests/test_scheduler.py": "93fbc606b72736313677278db8c33718e2238bce230eb9cfa17c6aee04ad835b",
+    "results/practice.json": "a532efbd72d7f6d86c5ecd9acbeb8677fc705ae43f7f5c140e59f09f4f4d3e63",
+    "results/practice_official_t4.json": "a532efbd72d7f6d86c5ecd9acbeb8677fc705ae43f7f5c140e59f09f4f4d3e63",
+    "results/policy_trace_official_t4.json": "87050d80bd0fb4eb8a4ca00e24eb0358ed933563d266900a0b81a3a8a012dd2b",
+    "results/official_environment.json": "cf0a1a96ce1bfdc461fb2b3b91018a676f8a47ab6c1da258be872c8394006eca"
+  }
+}

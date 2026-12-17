@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "Tesla T4, 15360 MiB",
+  "torch": "2.12.0+cu126",
+  "cuda": "12.6",
+  "cuda_available": true,
+  "transformers": "5.15.1",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "dtype": "float16",
+  "attention": "SDPA"
+}
